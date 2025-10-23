@@ -1,0 +1,28 @@
+.job-card {
+  position: relative;
+  background-color: #d1d5db;
+  border-radius: 20px;
+  aspect-ratio: 1 / 1;
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.arrow-icon {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #8b5cf6;
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(139, 92, 246, 0.4);
+}
+
+.icon {
+  color: #fff;
+  width: 16px;
+  height: 16px;
+}

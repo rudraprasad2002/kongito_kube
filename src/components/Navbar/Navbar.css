@@ -1,0 +1,37 @@
+nav{
+  display: flex;
+  justify-content: space-between;
+  width: 1050px;
+  height: 65px;
+  justify-content: space-around;
+  border-radius: 40px;
+  margin-top: 15px;
+  box-shadow: 2px 2px #888888;
+  background-color: rgb(247, 238, 223);
+  margin-left: 55px;
+ 
+  align-items: center;
+}
+.navbar{
+   list-style: none;
+  
+}
+.navbar li{
+   margin-right: 20px;
+   
+}
+.navbar li:hover{
+  cursor: pointer;
+  color: #635bff;
+  font-weight: 700;
+}
+
+.search-bar input{
+  border-radius: 40px;
+  border: 1px solid;
+  outline: none;
+  width: 180px;
+  height: 35px;
+  margin-right: -30px;
+  
+}

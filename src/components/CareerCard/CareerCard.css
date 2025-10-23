@@ -1,0 +1,187 @@
+
+.partner{
+  margin-bottom: 60px;
+  margin-top: -40px;
+  background-color: #6c63ff;
+  color: white;
+  width: 1070px;
+  height: 90px;
+  border-radius: 20px;
+  
+  
+  
+}
+.partner-logo ul{
+ display: flex;
+ justify-content: space-evenly;
+ padding-top: 30px;
+ 
+ 
+ 
+}
+.partner-logo-list li {
+  list-style: none;
+  
+}
+
+
+
+
+.career-section {
+  text-align: center;
+  padding: 80px 50px;
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Heading + Paragraph */
+.career-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+
+.career-header p {
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Category Buttons */
+.career-categories {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.category-btn {
+  padding: 10px 22px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.category-btn.active {
+  color: #6c63ff;
+  border-color: #6c63ff;
+}
+
+.category-btn:hover {
+  border-color: #6c63ff;
+  color: #6c63ff;
+}
+
+/* Slider Navigation */
+.slider-nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.nav-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn.black {
+  background: #000;
+  color: #fff;
+}
+
+.nav-btn.purple {
+  background: #6c63ff;
+  color: #fff;
+}
+
+/* Dots */
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 50px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.dot.active {
+  background: #6c63ff;
+}
+
+/* Card Section */
+.career-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.career-card {
+  width: 280px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image {
+  background: #ccc;
+  height: 160px;
+  border-radius: 20px 20px 0 0;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.learn-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.learn-btn:hover {
+  background: #5149cc;
+}
